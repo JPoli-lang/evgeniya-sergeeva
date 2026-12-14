@@ -1,259 +1,501 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Личность через числа | Нумерология</title>
-<meta name="description" content="Нумерологическая консультация по вопросам самореализации и дохода. Индивидуальный разбор голосовыми сообщениями">
-<meta name="robots" content="noindex, nofollow">
-<meta property="og:title" content="Личность через числа | Нумерология">
-<meta property="og:description" content="Нумерологическая консультация по вопросам самореализации и дохода. Индивидуальный разбор голосовыми сообщениями">
+<!doctype html>
+<html lang="ru" data-vk="1"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Разбор по дате рождения | Нумеролог Евгения Сергеева</title>
+<meta name="description" content="Задайте один вопрос о работе, доходе или самореализации. Евгения подготовит индивидуальный разбор и пришлёт голосовые сообщения в течение двух суток.">
+<link rel="canonical" href="https://jpoli-lang.github.io/evgeniya-sergeeva/">
 <meta property="og:type" content="website">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Евгения Сергеева",
-  "jobTitle": "консультант по цифровой психологии и нумерологии",
-  "description": "Помогаю исследовать личностные особенности, привычные модели поведения и повторяющиеся жизненные сценарии через интерпретацию даты рождения и обсуждение индивидуального запроса."
-}
-</script>
-<link rel="stylesheet" href="style.css">
+<meta property="og:url" content="https://jpoli-lang.github.io/evgeniya-sergeeva/">
+<meta property="og:title" content="Разбор по дате рождения | Нумеролог Евгения Сергеева">
+<meta property="og:description" content="Задайте один вопрос о работе, доходе или самореализации. Евгения подготовит индивидуальный разбор и пришлёт голосовые сообщения в течение двух суток.">
+<meta property="og:image" content="https://jpoli-lang.github.io/evgeniya-sergeeva/img/evgeniya-blazer.webp">
+<link rel="preload" as="image" imagesrcset="img/evgeniya-blazer-540.webp 540w, img/evgeniya-blazer-810.webp 810w, img/evgeniya-blazer.webp 1086w" imagesizes="(max-width: 505px) 63vw, (max-width: 800px) 315px, 100vw" fetchpriority="high">
 <style>
-:root {
-  --шрифт-заголовков: 'Times New Roman', Times, serif;
-  --шрифт-текста: 'Segoe UI', Arial, sans-serif;
-  --цвет-фон: #2C2E38; --цвет-фон-2: #393B48; --цвет-фон-карточки: #414452;
-  --цвет-текст: #F7F5F2; --цвет-текст-мягкий: #C7C7D0; --цвет-текст-тихий: #9395A1;
-  --цвет-акцент: #C9A86A; --цвет-акцент-тёмный: #AD8C4D; --цвет-акцент-яркий: #E0C085; --цвет-акцент-глубже: #B29256; --цвет-акцент-маркер: #C9A86A; --цвет-на-акценте: #2C2E38;
-  --цвет-линия: #505362; --цвет-тёмный-фон: #22242D; --цвет-тёмный-фон-2: #2C2E38; --цвет-тёмный-текст: #F7F5F2; --цвет-тёмный-фон-3: #272934; --цвет-тёмный-фон-4: #343641;
-  --цвет-тёплый: #C9A86A; --цвет-тёплый-мягкий: #E2CEA8;
-  --цвет-стекло: color-mix(in srgb, #22242D 88%, transparent); --тень: 0 12px 34px color-mix(in srgb, #15161C 40%, transparent); --тень-чип: 0 10px 30px color-mix(in srgb, #15161C 48%, transparent); --тень-глубокая: 0 24px 60px color-mix(in srgb, #15161C 56%, transparent); --тень-спутник: 0 30px 60px color-mix(in srgb, #15161C 70%, transparent); --тень-плиты: 0 40px 100px color-mix(in srgb, #15161C 78%, transparent);
-  --кегль-h1: clamp(39px, 6.8vw, 66px); --кегль-h2: clamp(29px, 4.3vw, 46px); --кегль-текст: clamp(16px, 1vw, 17px); --кегль-лид: clamp(17px, 1.1vw, 19px); --кегль-мелкий: 14px; --кегль-кикер: clamp(14px, 1.1vw, 15px); --кегль-цифра: 32px; --разрядка-кикера: .12em;
-  --отступ-секции: clamp(56px, 9vw, 116px); --отступ-блока: clamp(16px, 2vw, 26px); --отступ-секции-тихо: clamp(44px, 7vw, 90px); --отступ-секции-громко: clamp(64px, 10.5vw, 132px); --ширина: 1100px; --ширина-колонки: 540px; --радиус: 12px; --радиус-малый: 6px; --радиус-карточки: 16px; --радиус-плитки: 20px; --радиус-телефон: 46px; --кнопка-радиус: 10px; --радиус-модуля: 14px; --нить: 1px; --плавность: cubic-bezier(.2,.7,.2,1); --длительность: .25s;
-  --цвет-тёплый-тёмный: #876931;
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/CormorantGaramond.woff2);font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/CormorantGaramond-Italic.woff2);font-style:italic;font-weight:300 700;font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/Manrope.woff2);font-weight:200 800;font-display:swap}
+:root{
+ --цвет-фон-карточки:#FFFFFF; --цвет-текст-тихий:#9293A0; --цвет-на-акценте:#FFFFFF;
+ --цвет-фон:#F7F5F2; --цвет-фон-2:#ECE8F5; --цвет-текст:#2C2E38; --цвет-текст-мягкий:#5F6170;
+ --цвет-акцент:#5D5698; --цвет-акцент-тёмный:#454071; --цвет-акцент-яркий:#736BB5; --цвет-линия:#B8BEDC;
+ --цвет-тёмный-фон:#2C2E38; --цвет-тёмный-фон-2:#393B48; --цвет-тёплый:#C9A86A; --цвет-тёплый-мягкий:#E2CEA8;
+ --paper:var(--цвет-фон);--lavender:var(--цвет-фон-2);--ink:var(--цвет-текст);--accent:var(--цвет-акцент);--soft:var(--цвет-линия);--gold:var(--цвет-тёплый);--title:"Cormorant Garamond",serif
+}
+*{margin:0;box-sizing:border-box}
+body{overflow-x:clip;background:var(--paper);color:var(--ink);font:18px/1.5 Manrope,sans-serif}
+.cover{background:linear-gradient(112deg,var(--paper) 18%,var(--lavender) 52%,var(--soft) 80%,var(--accent));color:var(--ink);font:18px/1.5 Manrope,sans-serif}
+header,.intro{width:min(86%,1280px);margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:17px 0;border-bottom:1px solid var(--soft);font:600 28px var(--title)}
+small{font:600 13px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.intro{min-height:min(calc(100svh - 69px),820px);display:grid;grid-template-columns:50% 50%;align-content:center;padding:16px 0;position:relative;isolation:isolate}
+h1{font:600 clamp(40px,5.48vw,82px)/.98 var(--title);letter-spacing:-.03em;margin:12px 0 17px}
+em{color:var(--accent)}
+p{max-width:min(94%,530px);font-size:clamp(17px,1.35vw,21px);text-wrap:pretty}
+aside{display:flex;gap:26px;align-items:center;margin:26px 0 16px}
+button,.request{font:600 17px Manrope,sans-serif;background:var(--accent);color:var(--paper);border:none;padding:17px 30px;border-radius:32px}
+.request,.vk{display:inline-block;text-align:center;text-decoration:none;vertical-align:middle;position:relative;overflow:hidden;--glow:var(--accent);animation:request-glow 4s ease-in-out infinite}
+#экран-05 .request{--glow:var(--paper)}
+#экран-07 .request{--glow:var(--gold)}
+.request::after,.vk::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 38%,#ffffff38 50%,transparent 62%);animation:request-shine 6s ease-in-out infinite}
+.vk::after{animation-delay:-.65s}
+@keyframes request-glow{
+ 0%,100%{box-shadow:inset 0 -3px 0 #2c2e3824,0 4px 12px color-mix(in srgb,var(--glow) 15%,transparent)}
+ 50%{box-shadow:inset 0 -3px 0 #2c2e3824,0 5px 20px color-mix(in srgb,var(--glow) 36%,transparent)}
+}
+@keyframes request-shine{0%,68%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){.request::after,.vk::after{animation-name:quiet-shine}}
+@keyframes quiet-shine{0%,100%{opacity:0}50%{opacity:.35}}
+.channels a:hover{filter:brightness(.94)}
+.channels a:focus-visible{outline:3px solid currentColor;outline-offset:-6px}
+b{font:600 28px var(--title);white-space:nowrap}
+footer{font-size:15px;color:var(--ink);opacity:.8}
+section{grid-column:1;position:relative;z-index:1}
+figure{position:absolute;inset:0 calc((100% - 100vw)/2) 0 42%;overflow:clip;pointer-events:none}
+img{position:absolute;bottom:0;left:2%;width:96%;height:98%;object-fit:contain;object-position:center bottom;filter:saturate(1.13) contrast(1.04)}
+.cover{position:relative;isolation:isolate}
+.digits{position:absolute;inset:0;overflow:hidden;pointer-events:none;user-select:none;z-index:-1}
+.digits span{position:absolute;transform:translate(-50%,-50%);font:500 var(--size)/1 var(--title);animation:pulse var(--period) ease-in-out var(--delay) infinite}
+@keyframes pulse{0%,100%{opacity:0}48%{opacity:var(--peak)}}
+@media(prefers-reduced-motion:reduce){.digits span{animation:none;opacity:calc(var(--peak)*.55)}}
+figcaption{position:absolute;bottom:7%;left:17%;width:94%;transform:rotate(-5deg);background:var(--accent);color:var(--paper);font:italic 600 clamp(24px,2.4vw,40px) var(--title);padding:.45em 0 .45em 12%;border-radius:60px 0 0 60px}
+.mobile-caption,.intro footer br{display:none}
+@media(max-width:800px){
+header,.intro{width:90%}header{font-size:18px;padding:11px 0}header small{max-width:126px;text-align:right;font-size:13px}
+.cover{background:var(--paper)}
+.cover:before{content:'';position:absolute;inset:0 0 auto;height:calc(63px + min(83vw,420px));background:radial-gradient(ellipse 90% 76% at 89% 34%,var(--soft),var(--lavender) 67%,transparent);z-index:-2}
+.digits{opacity:.55}
+.intro{display:block;align-content:start;padding:12px 0 16px;min-height:0}
+.intro section:first-child{position:absolute;top:12px;height:min(83vw,420px);width:90vw;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:min(2vw,10px)}
+.intro small{position:absolute;top:8px;font-size:clamp(13px,3.05vw,15px);max-width:min(43vw,210px);line-height:1.5;letter-spacing:.11em}
+h1{font-size:min(9.6vw,48px);line-height:1.1;width:42vw;margin:0}
+h1 span{display:block;margin-bottom:min(5.5vw,28px)}
+h1 span+br,h1 em br,figcaption,.intro footer span{display:none}
+h1 em{display:block;width:90vw;font-size:min(9vw,46px);line-height:1.04;margin-top:min(3vw,15px);white-space:nowrap}
+figure{position:relative;inset:auto;width:100vw;margin:0 0 10px -5vw;height:min(83vw,420px)}
+img{height:100%;left:2%;transform:translateX(24vw)}
+figure:after{content:'';position:absolute;inset:67% 0 0;background:linear-gradient(transparent,var(--paper) 84%)}
+p{font-size:16px}
+.intro p{max-width:100%;line-height:1.48}
+.mobile-caption{display:flex;align-items:center;gap:12px;color:var(--accent);font:italic 600 clamp(19px,5.6vw,28px) var(--title);margin-top:10px;padding:2px 0}
+.mobile-caption:before{content:'';width:10vw;height:1px;background:var(--gold)}
+aside{gap:16px}button,.request{font-size:16px;padding:14px 19px}b{font-size:21px}footer{font-size:14px}.intro footer br{display:inline}
+}
+#экран-02{width:min(86%,1120px);margin:auto;padding:clamp(28px,3vw,44px) 0}
+#экран-02 h2{text-align:center;font:600 clamp(32px,3.6vw,54px)/1 var(--title);letter-spacing:-.03em;text-wrap:balance}
+#экран-02 ol{display:grid;grid-template-columns:1fr 1fr;column-gap:6%;list-style:none;padding:0;margin:clamp(16px,1.6vw,24px) 0 clamp(24px,2.5vw,36px)}
+#экран-02 li{border-top:1px solid var(--soft);display:flex;align-items:center;gap:4%;padding:14px 0;font-size:clamp(17px,1.3vw,19px);text-wrap:pretty}
+#экран-02 span{flex:none;color:#a37a37;font:italic 500 clamp(38px,3.5vw,52px)/1 var(--title)}
+#экран-02 p{text-align:center;margin:auto;max-width:960px;text-wrap:balance}
+#экран-02 strong{color:var(--accent);font:italic 600 clamp(24px,2vw,30px)/1.1 var(--title);margin-right:.25em}
+@media(max-width:800px){
+#экран-02{width:90%}
+#экран-02 ol{grid-template-columns:1fr;margin-bottom:4px}
+#экран-02 li{padding:12px 0;font-size:16px}
+#экран-02 strong{display:block;margin:16px 0 5px}
+#экран-02 li:last-child{border-bottom:1px solid var(--soft)}
+}
+#экран-03{background:linear-gradient(110deg,var(--lavender),color-mix(in srgb,var(--lavender) 48%,var(--paper)));padding:clamp(40px,4vw,64px) 0}
+#экран-03 .results{width:min(86%,1120px);margin:auto;display:grid;grid-template-columns:36% 57%;justify-content:space-between;align-items:center}
+#экран-03 h2{font:600 clamp(36px,3.6vw,54px)/1.04 var(--title);letter-spacing:-.03em}
+#экран-03 em{display:block}
+#экран-03 svg{display:block;width:85%;margin-top:28px;color:var(--accent)}
+#экран-03 dl>div+div{border-top:1px solid var(--soft);margin-top:20px;padding-top:20px}
+#экран-03 dt{font:600 clamp(25px,2.1vw,32px)/1.1 var(--title);color:var(--цвет-акцент-тёмный);text-wrap:pretty}
+#экран-03 dd{font-size:clamp(17px,1.3vw,19px);margin-top:7px;text-wrap:pretty}
+@media(max-width:800px){
+#экран-03{padding:32px 0}
+#экран-03 .results{display:block;width:90%}
+#экран-03 h2{text-align:center;font-size:clamp(32px,6vw,40px)}
+#экран-03 svg{width:174px;margin:15px auto 22px}
+#экран-03 dd{font-size:16px}
+#экран-03 dl>div+div{margin-top:16px;padding-top:16px}
+}
+#экран-04{padding:clamp(36px,4vw,60px) 0;text-align:center;background:var(--paper)}
+#экран-04 .backdrop{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;user-select:none}
+#экран-04 .backdrop span{position:absolute;font:italic 500 min(34vw,510px)/1 var(--title);color:var(--accent);transform:translate(-50%,-50%);animation:drift-four 9s ease-in-out infinite alternate}
+#экран-04 .backdrop span:nth-child(1){left:4%;top:23%;opacity:.18}
+#экран-04 .backdrop span:nth-child(2){left:23%;top:83%;font-size:min(22vw,340px);color:var(--gold);opacity:.29;animation-delay:-6s}
+#экран-04 .backdrop span:nth-child(3){left:84%;top:8%;font-size:min(19vw,290px);color:var(--gold);opacity:.32;animation-delay:-3s}
+#экран-04 .backdrop span:nth-child(4){left:98%;top:53%;opacity:.16;animation-delay:-8s}
+#экран-04 .шаг__номер{background:var(--paper)}
+@keyframes drift-four{from{translate:0 -8px}to{translate:0 8px}}
+@media(prefers-reduced-motion:reduce){#экран-04 .backdrop span{animation:none}}
+#экран-04 h2{font:600 clamp(32px,3.6vw,54px)/1.04 var(--title);letter-spacing:-.03em}
+#экран-04 .лента{width:min(90%,1200px);margin:clamp(24px,2.5vw,36px) auto 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+#экран-04 li{position:relative}
+#экран-04 .шаг__номер{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 16px;border:1px solid var(--gold);border-radius:50%;color:var(--accent);font:italic 600 34px/1 var(--title);padding-bottom:6px}
+#экран-04 li:not(:last-child)::after{content:"";position:absolute;top:29px;left:calc(50% + 42px);width:calc(113.04% - 84px);height:1px;background:var(--gold)}
+#экран-04 h3{font:600 clamp(25px,2vw,30px)/1.1 var(--title);text-wrap:balance}
+#экран-04 p{margin:10px auto 0;max-width:100%;font-size:clamp(17px,1.25vw,19px);text-wrap:pretty}
+#экран-04 strong{color:var(--accent);font-weight:650}
+@media(max-width:800px){
+#экран-04 .лента{grid-template-columns:1fr;gap:24px;text-align:left}
+#экран-04 li{display:grid;grid-template-columns:42px 1fr;column-gap:14px}
+#экран-04 li:not(:last-child)::after{display:none}
+#экран-04 .шаг__номер{grid-row:1/3;width:42px;height:42px;font-size:27px;margin:0;padding-bottom:4px}
+#экран-04 p{margin:7px 0 0;font-size:16px}
+#экран-04 .backdrop span:nth-child(1){left:96%;top:14%;font-size:clamp(180px,52vw,270px)}
+#экран-04 .backdrop span:nth-child(2){left:5%;top:40%;font-size:clamp(190px,52vw,265px)}
+#экран-04 .backdrop span:nth-child(3){display:none}
+#экран-04 .backdrop span:nth-child(4){left:91%;top:84%;font-size:clamp(200px,58vw,290px)}
+}
+#экран-05{background:radial-gradient(ellipse at 78% 10%,var(--цвет-акцент-яркий),transparent 62%),linear-gradient(115deg,var(--цвет-акцент-тёмный),var(--accent));color:var(--paper)}
+#экран-05 .offer{width:min(86%,1120px);margin:auto;display:grid;grid-template-columns:56% 38%;justify-content:space-between;align-items:center;padding:clamp(44px,4.5vw,72px) 0}
+#экран-05 h2{font:600 clamp(36px,3.6vw,54px)/1.04 var(--title);letter-spacing:-.03em}
+#экран-05 em{display:block;color:var(--цвет-тёплый-мягкий)}
+#экран-05 p{margin-top:22px;max-width:570px;font-size:clamp(17px,1.3vw,19px)}
+#экран-05 .order{text-align:center}
+#экран-05 .amount{position:relative;display:grid;place-items:center;max-width:100%;width:clamp(244px,24vw,360px);aspect-ratio:3;margin:0 auto 26px;font:600 clamp(46px,4.2vw,66px)/1 var(--title);white-space:nowrap}
+#экран-05 svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;color:var(--цвет-тёплый-мягкий)}
+#экран-05 .request{background:var(--paper);color:var(--цвет-акцент-тёмный);max-width:100%}
+@media(max-width:800px){
+#экран-05 .offer{width:90%;display:block;padding:36px 0;text-align:center}
+#экран-05 h2{font-size:clamp(29px,8.2vw,40px)}
+#экран-05 p{margin:17px auto 24px;font-size:16px;text-wrap:balance}
+#экран-05 .amount{margin-bottom:21px}
+}
+#экран-06{width:min(86%,1120px);margin:auto;padding:clamp(56px,6vw,88px) 0;display:grid;grid-template-columns:35% 1fr;column-gap:8%;align-items:center}
+#экран-06 .portrait{grid-row:1/3;position:relative;aspect-ratio:3/4;mask-image:linear-gradient(black 90%,transparent 100%)}
+#экран-06 img{display:block;position:static;transform:none;filter:none;width:100%;height:100%;object-fit:contain}
+#экран-06 .author-head{align-self:end}
+#экран-06 h2{font:600 clamp(32px,3.6vw,54px)/1.04 var(--title);letter-spacing:-.03em}
+#экран-06 p{max-width:none;font-size:clamp(17px,1.3vw,19px)}
+#экран-06 .author-head p{margin-top:22px}
+#экран-06 strong{font:600 italic 1.45em/1.1 var(--title);color:var(--accent)}
+#экран-06 .bio{align-self:start;margin-top:12px}
+#экран-06 .bio p+p{margin-top:12px}
+#экран-06 ul{list-style:none;padding:20px 0 0;margin-top:24px;border-top:1px solid var(--soft);display:grid;grid-template-columns:1fr 1fr;gap:6%;font-size:16px}
+#экран-06 li:before{content:"";display:block;width:36px;height:2px;background:var(--gold);margin-bottom:10px}
+@media(max-width:800px){
+#экран-06{width:90%;padding:44px 0;grid-template-columns:40% 1fr;column-gap:6%}
+#экран-06 .portrait{grid-row:1}
+#экран-06 .author-head{align-self:center}
+#экран-06 h2{font-size:clamp(27px,8vw,42px)}
+#экран-06 .author-head p{margin-top:14px}
+#экран-06 strong{display:block}
+#экран-06 .bio{grid-column:1/-1;margin-top:24px}
+#экран-06 p{font-size:16px}
+#экран-06 ul{font-size:16px;grid-template-columns:1fr;gap:14px}
+#экран-06 li{display:grid;grid-template-columns:22px 1fr;gap:12px}
+#экран-06 li:before{width:100%;margin-top:.73em}
+}
+#экран-07{overflow:hidden;isolation:isolate;text-align:center;padding:clamp(56px,6vw,94px) 5%;background:radial-gradient(ellipse at 50% 25%,var(--paper),var(--lavender) 70%,var(--soft) 135%)}
+#экран-07 svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;color:var(--gold);pointer-events:none}
+#экран-07 h2{font:600 clamp(34px,4.5vw,66px)/1.03 var(--title);letter-spacing:-.03em;text-wrap:balance}
+#экран-07 h2 em{display:block}
+#экран-07 h3{font:600 clamp(18px,1.5vw,23px)/1.45 Manrope,sans-serif;margin:36px auto 0;text-wrap:balance}
+#экран-07 strong{display:flex;align-items:center;justify-content:center;gap:20px;color:var(--accent);font:italic 600 clamp(48px,4.6vw,74px)/1.1 var(--title);margin:4px 0 0}
+#экран-07 strong::before,#экран-07 strong::after{content:"";width:clamp(32px,5vw,78px);height:1px;background:var(--gold)}
+#экран-07 p{max-width:600px;margin:30px auto 0;text-wrap:balance;line-height:1.65}
+#экран-07 .request{margin-top:32px;max-width:100%;text-wrap:balance;background:var(--gold);color:var(--ink);font-weight:750}
+#экран-07 .note{font-size:16px;max-width:490px;margin-top:22px;color:var(--цвет-текст-мягкий)}
+#экран-07 .split{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:7%;max-width:1120px;margin:auto;text-align:left}
+#экран-07 .split h2{font-size:clamp(42px,4vw,60px)}
+#экран-07 .mobile-consult{display:none}
+#экран-07 .split p{text-wrap:pretty}
+#экран-07 .split aside{display:block;text-align:center;margin:0}
+#экран-07 .split h3{margin-top:16px}
+#экран-07:has(.split) svg{width:132%;left:-16%;opacity:.6}
+@media(max-width:800px){#экран-07:has(.mobile-consult) svg{opacity:1}}
+#экран-07 .lead h2 em{font-size:1.25em}
+#экран-07 .lead h3{font:italic 600 clamp(29px,2.6vw,42px)/1.15 var(--title);color:var(--accent)}
+#экран-07 .lead p{margin-top:18px}
+@media(max-width:800px){
+#экран-07 h2{font-size:clamp(29px,8.6vw,44px)}
+#экран-07 h3{margin:30px auto 0}
+#экран-07 p{font-size:16px;margin-top:24px}
+#экран-07 .note{font-size:16px}
+#экран-07 .mobile-consult{display:block}
+#экран-07 .split{display:none}
+#экран-07 .split.preview{display:block}
+#экран-07 .split h2{font-size:clamp(34px,10vw,46px)}
+#экран-07 .split aside{margin-top:34px}
+#экран-07 .split aside p{text-wrap:balance}
+#экран-07 .request{font-size:16px;padding:14px 24px;border-radius:40px}
+#экран-07 svg,#экран-07:has(.split) svg{width:150%;left:-25%}
+}
+header{position:relative;z-index:3;gap:12px}
+header span{white-space:nowrap}
+.menu-toggle{display:none}
+#sections{display:flex;gap:clamp(16px,1.55vw,26px);font:600 14px/1.4 Manrope,sans-serif}
+#sections a{display:flex;align-items:center;color:var(--ink);text-decoration:none;padding:12px 0;margin:-12px 0}
+#sections a:is(:hover,:focus-visible){color:var(--цвет-акцент-тёмный);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:6px;text-decoration-thickness:2px}
+header :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:1250px){
+ header{gap:8px}
+ header small{margin-left:auto}
+ .menu-toggle{display:grid;place-items:center;order:1;width:44px;height:44px;flex:none;margin:-10px -8px -10px 0;padding:0;background:transparent;color:var(--цвет-акцент-тёмный);cursor:pointer}
+ .menu-toggle[aria-expanded=true] .bars,.menu-toggle[aria-expanded=false] .cross{display:none}
+ #sections{display:none;position:absolute;right:0;top:calc(100% + 6px);width:min(100%,360px);padding:8px 22px;background:var(--paper);border:1px solid var(--soft);border-radius:18px;box-shadow:0 12px 34px #2c2e3824;font-size:16px;max-height:calc(100dvh - 100px);overflow:auto}
+ .menu-toggle[aria-expanded=true]+#sections{display:block}
+ #sections a{margin:0;min-height:48px;justify-content:space-between}
+ #sections a+a{border-top:1px solid var(--lavender)}
+ #sections a:after{content:"";width:7px;height:7px;border:solid var(--accent);border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);margin-right:4px}
+}
+@media(max-width:360px){
+ header{gap:4px;font-size:17px}
+ header small{letter-spacing:.06em}
+}
+.channels{display:inline-grid;gap:12px;max-width:100%;vertical-align:middle}
+.channels .vk,.channels .request{display:flex;align-items:center;justify-content:center;text-align:center;padding:14px 20px}
+.channels .vk{--glow:#0068e5;background:var(--glow);border:1px solid #ffffff66;border-radius:32px;color:#fff;font:700 17px Manrope,sans-serif}
+#экран-07 .channels{margin-top:32px}
+#экран-07 .channels .request{margin:0}
+.cover aside b{white-space:nowrap;font:800 clamp(30px,3vw,44px)/1.15 Manrope,sans-serif;letter-spacing:-.035em;color:var(--цвет-акцент-тёмный)}
+@media(min-width:801px) and (max-width:920px){.cover aside{gap:16px}.cover .channels a{font-size:16px;padding:14px 16px}}
+@media(max-width:800px){.cover aside b{font-size:clamp(22px,6.6vw,34px)}}
+@media(max-width:759px){.channels .vk,.channels .request{font-size:16px;padding:13px 15px}}
+@media(max-width:360px){.cover aside{gap:10px}.cover .channels a{font-size:14px;padding:13px 9px}}
+html[data-vk] .channels .vk{--glow:#ca9332;color:var(--ink);border-color:#a4753659;background:var(--finish)}
+html[data-vk="1"]{--finish:linear-gradient(112deg,#daa84f,#ffe196 46%,#d6a245)}
+
+
+html[data-vk] #экран-07 .request{background:var(--accent);color:var(--paper);--glow:var(--accent)}
+ .cover aside{flex-direction:column;width:min(100%,476px);gap:10px;margin:8px 0 12px}
+ .cover .cost{display:flex;align-items:center;justify-content:center;gap:12px;font:italic 600 30px/1 var(--title)}
+ .cover .cost b{position:relative;display:grid;place-items:center;width:4.7em;aspect-ratio:240/86;font:700 49px/1 var(--title);letter-spacing:-.02em;padding-bottom:.1em;isolation:isolate}
+ .cover .cost svg{position:absolute;inset:0;width:100%;height:100%;color:#b18337;overflow:visible}
+ .cover [data-design="3"] .cost b{width:3.2em;line-height:1.35}
+ .cover [data-design="3"] svg{top:12%}
+ .cover .channels{width:100%}
+ @media(min-width:1160px){
+ .cover .channels{grid-template-columns:1fr 1fr;gap:16px}
+ }
+ @media(max-width:1159px){.cover aside{width:min(100%,360px)}.cover .cost{font-size:23px}.cover [data-design="3"] .cost b{font-size:38px}}
+ @media(max-width:800px){
+ .cover aside{gap:7px;margin:6px auto 10px}
+ .cover .cost{gap:8px;font-size:clamp(20px,6vw,25px)}
+ .cover [data-design="3"] .cost b{font-size:clamp(32px,9vw,38px)}
+ .cover .channels{gap:9px}
+ }
+ @media(max-width:800px) and (max-height:760px){
+ .cover [data-design="3"] .channels{grid-template-columns:1fr 1fr}
+ .cover [data-design="3"] .channels a{padding:9px 6px;line-height:1.25;text-wrap:balance}
+ .intro figure,.intro section:first-child{height:min(78vw,390px)}
+ .cover:before{height:calc(63px + min(78vw,390px))}
+ }
+ @media(max-width:450px) and (max-height:660px){
+ .intro figure+section{display:flex;flex-direction:column}
+ .cover aside{order:-1;margin:0 auto 16px}
+ }
+ @media(min-width:1160px) and (max-height:680px){
+ .cover h1{font-size:52px;margin:6px 0 10px}
+ .cover .intro{padding:8px 0}
+ }
+.site-end{opacity:1;display:flex;align-items:center;justify-content:space-between;width:min(86%,1280px);margin:auto;padding:24px 0;gap:14px}
+.site-end .owner{font:600 25px/1.2 var(--title)}
+.site-end .field{font:500 15px/1.5 Manrope,sans-serif;color:var(--цвет-текст-мягкий)}
+.site-end .contacts{display:flex;gap:12px}
+.site-end a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--paper)}
+.site-end a:hover,.site-end a:focus-visible{background:var(--цвет-акцент-тёмный)}
+.site-end a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.site-end svg{width:24px;height:24px;fill:currentColor}
+@media(max-width:800px){
+.site-end{flex-direction:column;gap:5px;width:90%;text-align:center}
+.site-end .owner{font-size:23px}
+.site-end .contacts{margin-top:9px}
 }
 </style>
+<main>
+<div class="cover">
+<div class="digits" aria-hidden="true"></div>
+<header>
+<span>Евгения Сергеева</span>
+<button type="button" class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="sections">
+<svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+<path class="bars" d="M2 6H24M2 13H24M2 20H24"/><path class="cross" d="M5 5L21 21M5 21L21 5"/>
+</svg>
+</button>
+<nav id="sections" aria-label="Разделы страницы">
+<a href="#экран-02">Вопросы</a>
+<a href="#экран-03">Результат</a>
+<a href="#экран-04">Как проходит разбор</a>
+<a href="#экран-05">Стоимость</a>
+<a href="#экран-06">Обо мне</a>
+<a href="#экран-07">Консультация</a>
+</nav>
+<small>Нумерология и психология</small>
+</header>
+<div class="intro">
+<section><small>Разбор по дате рождения</small>
+<h1><span>Знаю, чего хочу.</span><br>Почему я всё время<br><em>откладываю<br> первый шаг?</em></h1></section>
+<figure><img src="img/evgeniya-blazer.webp" srcset="img/evgeniya-blazer-540.webp 540w, img/evgeniya-blazer-810.webp 810w, img/evgeniya-blazer.webp 1086w" sizes="(max-width: 505px) 63vw, (max-width: 800px) 315px, 100vw" width="1086" height="1448" alt="Евгения Сергеева" fetchpriority="high"><figcaption>За каждой датой — человек</figcaption></figure>
+<section><p>Пришлите дату рождения и один вопрос о работе, доходе или самореализации. Я подготовлю разбор и запишу голосовые сообщения с тем, на что стоит обратить внимание и какие шаги можно попробовать.</p>
+<div class="mobile-caption">За каждой датой — человек</div>
+<aside data-design="3"><span class="cost">Стоимость разбора <b>4 900 ₽<svg aria-hidden="true" viewBox="0 0 240 86" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2.4" d="M15 76Q109 58 225 67Q138 67 72 80"/><circle cx="233" cy="67" r="2" fill="currentColor"/></svg></b></span><span class="channels"><a class="request" data-service="analysis" href="https://t.me/SergeevaConsultBot" target="_blank" rel="noopener noreferrer">Записаться в Telegram</a><a class="vk" data-service="analysis" href="https://vk.me/tvoy.cifrovoy.psiholog" target="_blank" rel="noopener noreferrer">Записаться в ВК</a></span></aside>
+<footer>Без обязательного созвона<span> · </span><br>Ответ в течение двух суток</footer></section>
+</div>
+</div>
+<section id="экран-02" aria-labelledby="questions">
+<h2 id="questions">С каким вопросом можно <em>прийти на разбор?</em></h2>
+<ol aria-label="Примеры вопросов">
+<li><span aria-hidden="true">01</span>«Я многое умею, но не понимаю, куда двигаться дальше»</li>
+<li><span aria-hidden="true">02</span>«Мне сложно говорить о своей работе и называть цену, которую считаю справедливой»</li>
+<li><span aria-hidden="true">03</span>«Хочу сменить работу, но боюсь потерять в доходе»</li>
+<li><span aria-hidden="true">04</span>«Уже знаю, чем хочу заниматься, но всё откладываю первый шаг»</li>
+</ol>
+<p><strong>Ваш вопрос может звучать иначе.</strong> Расскажите, что происходит и в чём вы хотите разобраться.</p>
+</section>
+<section id="экран-03" aria-labelledby="results-title">
+<div class="results">
+<div>
+<h2 id="results-title">Что вы унесёте <em>из разбора</em></h2>
+<svg viewBox="0 0 320 60" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+<path d="M3 28v4 M12 27v6 M21 25v10 M30 21v18 M39 24v12 M48 16v28 M57 8v44 M66 18v24 M75 23v14 M84 26v8 M93 21v18 M102 11v38 M111 3v54 M120 10v40 M129 18v24 M138 13v34 M147 22v16 M156 26v8 M165 24v12 M174 19v22 M183 23v14 M192 26v8 M201 27v6 M210 25v10 M219 18v24 M228 12v36 M237 18v24 M246 7v46 M255 15v30 M264 22v16 M273 25v10 M282 22v16 M291 26v8 M300 27v6 M309 28v4 M318 28v4"/>
+<path stroke="var(--gold)" d="M3 28v4 M12 27v6 M21 25v10 M30 21v18 M39 24v12 M48 16v28 M57 8v44 M66 18v24 M75 23v14 M84 26v8"/>
+</svg>
+</div>
+<dl>
+<div><dt>Взгляд на вашу ситуацию со стороны</dt><dd>Объясню, как я её вижу и на какие детали предлагаю обратить внимание.</dd></div>
+<div><dt>Возможные следующие шаги</dt><dd>Предложу, что можно обдумать или попробовать в вашей ситуации.</dd></div>
+<div><dt>Голосовые сообщения</dt><dd>Их можно переслушать, когда будет время спокойно вернуться к вопросу.</dd></div>
+</dl>
+</div>
+</section>
+<section id="экран-04" aria-labelledby="process-title">
+<div class="backdrop" aria-hidden="true"><span>8</span><span>7</span><span>2</span><span>9</span></div>
+<h2 id="process-title">Как проходит <em>разбор</em></h2>
+<ol class="лента">
+<li><span class="шаг__номер" aria-hidden="true">1</span>
+<h3>Оставьте заявку</h3>
+<p>Пришлите дату рождения и один вопрос, который хотите разобрать.</p></li>
+<li><span class="шаг__номер" aria-hidden="true">2</span>
+<h3>Я подготовлю разбор</h3>
+<p>Посмотрю на ваш вопрос с помощью нумерологии и запишу ответ.</p></li>
+<li><span class="шаг__номер" aria-hidden="true">3</span>
+<h3>Получите голосовые сообщения</h3>
+<p>Я пришлю их <strong>в течение двух суток</strong> после того, как получу дату рождения и вопрос. Созваниваться необязательно.</p></li>
+</ol>
+</section>
+<section id="экран-05" aria-labelledby="offer-title">
+<div class="offer">
+<div>
+<h2 id="offer-title">Индивидуальный разбор <em>одного вопроса</em></h2>
+<p>Вы получите ответ в голосовых сообщениях. Я пришлю их в течение двух суток после того, как получу ваш вопрос и дату рождения.</p>
+</div>
+<div class="order">
+<div class="amount">4 900 ₽
+<svg viewBox="0 0 330 110" aria-hidden="true" fill="none" stroke="currentColor">
+<ellipse cx="165" cy="55" rx="161" ry="48" transform="rotate(-7 165 55)"/>
+<ellipse cx="165" cy="55" rx="161" ry="48" transform="rotate(6 165 55)" opacity=".42"/>
+<circle cx="287" cy="8" r="4" fill="currentColor"/><circle cx="43" cy="102" r="3" fill="currentColor"/>
+</svg>
+</div>
+<span class="channels"><a class="request" data-service="analysis" href="https://t.me/SergeevaConsultBot" target="_blank" rel="noopener noreferrer">Записаться в Telegram</a><a class="vk" data-service="analysis" href="https://vk.me/tvoy.cifrovoy.psiholog" target="_blank" rel="noopener noreferrer">Записаться в ВК</a></span>
+</div>
+</div>
+</section>
+<section id="экран-06" aria-labelledby="author-title">
+<div class="portrait"><img src="img/sun2.webp" srcset="img/sun2-468.webp 468w, img/sun2.webp 900w" sizes="(max-width: 800px) 36vw, 900px" width="900" height="1200" alt="Евгения Сергеева" loading="lazy" decoding="async"></div>
+<div class="author-head">
+<h2 id="author-title">Кто проведёт <em>ваш разбор</em></h2>
+<p>Меня зовут <strong>Евгения Сергеева.</strong></p>
+</div>
+<div class="bio">
+<p>С 2008 года я работаю с цифрами и аналитикой. Этот опыт приучил меня замечать детали и объяснять сложное простыми словами.</p>
+<p>В разборе я начинаю с вашего вопроса и связываю наблюдения с тем, что происходит в вашей жизни.</p>
+<ul>
+<li>Высшее экономическое образование, специальность «бухгалтер&#8209;экономист»</li>
+<li>Профессиональная переподготовка по цифровой психологии — 360&nbsp;часов</li>
+</ul>
+</div>
+</section>
+<section id="экран-07" aria-label="Бесплатная диагностическая консультация">
+<svg viewBox="0 0 1440 600" preserveAspectRatio="none" fill="none" aria-hidden="true">
+<path stroke="currentColor" d="M-10 460C330 415 302 103 136 179S87 612 474 620M1450 130C1070 179 1130 529 1300 421S1335 8 990 -20"/>
+<g fill="currentColor"><circle cx="136" cy="179" r="5"/><circle cx="1300" cy="421" r="5"/></g>
+</svg>
+<div id="consult-copy">
+<div class="split">
+<div>
+<h2>С чего <em>начать разговор?</em></h2>
+<p>Можно просто рассказать, что вас волнует. Вместе мы сформулируем вопрос для&nbsp;разбора.</p>
+</div>
+<aside>
+<strong>Бесплатно</strong>
+<h3>Диагностическая консультация<br>15&nbsp;минут</h3>
+<span class="channels"><a class="request" data-service="consultation" href="https://t.me/SergeevaConsultBot" target="_blank" rel="noopener noreferrer">Записаться в Telegram</a><a class="vk" data-service="consultation" href="https://vk.me/tvoy.cifrovoy.psiholog" target="_blank" rel="noopener noreferrer">Записаться в ВК</a></span>
+<p class="note">Заказывать ли платный разбор, вы решите после встречи.</p>
+</aside>
+</div>
+<div class="mobile-consult">
+<h2>Пока сложно <em>сформулировать вопрос?</em></h2>
+<h3>Диагностическая консультация · 15&nbsp;минут</h3>
+<strong>Бесплатно</strong>
+<p>Расскажите своими словами, что вас волнует. Я&nbsp;помогу вам сформулировать вопрос для&nbsp;разбора.</p>
+<span class="channels"><a class="request" data-service="consultation" href="https://t.me/SergeevaConsultBot" target="_blank" rel="noopener noreferrer">Записаться в Telegram</a><a class="vk" data-service="consultation" href="https://vk.me/tvoy.cifrovoy.psiholog" target="_blank" rel="noopener noreferrer">Записаться в ВК</a></span>
+<p class="note">После консультации вы сами решите, хотите&nbsp;ли заказать платный разбор.</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-end">
+<span class="owner">© 2026 Евгения Сергеева</span>
+<span class="field">Нумерология и психология</span>
+<div class="contacts">
+<a href="https://t.me/SergeevaConsultBot" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram-бот">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11.2 20.8 4c1.1-.4 1.6.1 1.4 1.3l-3 14.1c-.2 1-.9 1.3-1.8.7l-6.5-4.8c-.7-.5-.8-.9-.1-1.5l7-6.3c.4-.4.1-.6-.4-.3l-9.2 5.9c-.6.4-1.2.5-2 .2L2 12.1c-.8-.2-.7-.6 0-.9Z"/></svg>
+</a>
+<a href="https://vk.me/tvoy.cifrovoy.psiholog" target="_blank" rel="noopener noreferrer" aria-label="Написать в сообщество ВК">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.8 5.6h3.8c.3 4.7 2.2 8.1 4.9 9.1V5.6h3.6v5.2c2.6-.3 4.6-2.8 5.4-5.2h3.8a10.5 10.5 0 0 1-5 6.4 10.7 10.7 0 0 1 5.9 6.6h-4.1c-.9-2.5-3.1-4.4-6-4.7v4.7C5.7 18.6 1.2 14 .8 5.6Z"/></svg>
+</a>
+</div>
+</footer>
+
 <script>
-(function () {
-  var ЭТАЛОН = 0.535;                  // очко Open Sans — текстовой гарнитуры утверждённых макетов
-  var ПОТОЛОК = 1.2, МЁРТВАЯ = 0.02;   // выше потолка расползается раскладка; ближе к единице не трогаем вовсе
-  var КОМПЬЮТЕР = "(min-width: 900px)";
-  var ТОКЕНЫ = ["--кегль-текст", "--кегль-лид", "--кегль-мелкий", "--кегль-кикер"];
-  var корень = document.documentElement;
-  var холст = document.createElement("canvas").getContext("2d");
-  var ждём = 0;
-
-  function мера(буква) { var м = холст.measureText(буква); return (м && м.actualBoundingBoxAscent) || 0; }
-
-  function применить() {
-    ждём = 0;
-    if (!холст) { return; }
-
-    for (var i = 0; i < ТОКЕНЫ.length; i++) { корень.style.removeProperty(ТОКЕНЫ[i]); }
-    var стиль = getComputedStyle(корень), стек = стиль.getPropertyValue("--шрифт-текста").trim();
-    if (!стек) { return; }
-    холст.font = "400 100px " + стек;
-
-    var очко = Math.max(мера("х"), мера("x")) / 100;
-    if (!(очко > 0)) { return; }
-    var k = Math.round(Math.min(ПОТОЛОК, Math.max(1, ЭТАЛОН / очко)) * 1000) / 1000;
-    if (k - 1 < МЁРТВАЯ || !matchMedia(КОМПЬЮТЕР).matches) { k = 1; }
-    корень.setAttribute("data-очко", очко.toFixed(3));      // чтобы проверка могла сказать числа вслух
-    корень.setAttribute("data-поправка", k.toFixed(3));
-    if (k === 1) { return; }
-    for (i = 0; i < ТОКЕНЫ.length; i++) {
-      var было = стиль.getPropertyValue(ТОКЕНЫ[i]).trim();
-      if (было) { корень.style.setProperty(ТОКЕНЫ[i], "calc((" + было + ") * " + k + ")"); }
-    }
-  }
-
-  применить();
-
-  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(применить); }
-
-  addEventListener("resize", function () { ждём = ждём || requestAnimationFrame(применить); });
-})();
+const toggle=document.querySelector('.menu-toggle')
+const menu=document.querySelector('#sections')
+function closeMenu(){toggle.setAttribute('aria-expanded','false')}
+toggle.addEventListener('click',()=>toggle.setAttribute('aria-expanded',toggle.getAttribute('aria-expanded')!=='true'))
+document.addEventListener('pointerdown',event=>{
+ if(!toggle.contains(event.target)&&!menu.contains(event.target)) closeMenu()
+})
+document.addEventListener('click',event=>{
+ if(menu.contains(event.target)&&event.target.closest('a')) closeMenu()
+})
+document.addEventListener('focusin',event=>{
+ if(!menu.contains(event.target)&&event.target!==toggle) closeMenu()
+})
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){
+  closeMenu()
+  toggle.focus()
+ }
+})
+matchMedia('(max-width:1250px)').addEventListener('change',closeMenu)
+const field=document.querySelector('.digits')
+function scatter(width,height){
+ const mobile=matchMedia('(max-width:800px)').matches
+ const gap=mobile?48:74
+ const top=field.getBoundingClientRect().top
+ const copy=Array.from(document.querySelectorAll('header,.intro section'),el=>el.getBoundingClientRect())
+ const cols=Math.ceil(width/gap),rows=Math.ceil(height/gap)
+ const fragment=document.createDocumentFragment()
+ let seed=137
+ const random=()=> (seed=seed*16807%2147483647)/2147483647
+ for(let row=0;row<rows;row++)for(let col=0;col<cols;col++){
+  const x=(col+.15+.7*random())/cols,y=(row+.15+.7*random())/rows
+  // Match the radial mobile background and the 112-degree desktop gradient.
+  const tone=mobile
+   ? 1-Math.hypot((x-.82)/.82,(y-.43)/.57)/Math.SQRT2
+   : (x*width+y*height*.404)/(width+height*.404)
+  const px=x*width,py=y*height+top
+  const distance=Math.min(...copy.map(box=>Math.hypot(
+   Math.max(box.left-px,0,px-box.right),Math.max(box.top-py,0,py-box.bottom))))
+  const aroundPortrait=mobile || x>.46
+  const gold=aroundPortrait && random()<.44
+  const size=(.32+.62*random()**2)*gap*(gold?1.12:1)
+  const reveal=Math.min(1,Math.max(0,(distance-size*.4)/(gap*.55)))
+  const color=gold?'gold':tone>.68?'paper':'accent'
+  const contrast=gold ? .87 : color==='paper' ? .78 : .38
+  const peak=(.018+reveal*(aroundPortrait?contrast:.08))*(.76+.24*random())
+  const digit=document.createElement('span')
+  digit.textContent=Math.floor(random()*10)
+  digit.style.cssText='left:'+x*100+'%;top:'+y*100+'%;color:var(--'+color+');--size:'+size+'px;--peak:'+peak+';--period:'+(4+random()*5)+'s;--delay:-'+random()*10+'s'
+  fragment.append(digit)
+ }
+ field.replaceChildren(fragment)
+}
+new ResizeObserver(([entry])=>scatter(entry.contentRect.width,entry.contentRect.height)).observe(field)
 </script>
-</head>
-<body>
-<section class="блок блок--первый-экран первый-экран--сцена тёмный фон--пятна" id="экран-1" data-тип="первый-экран" data-схема="сцена" data-картинка="фото">
-<link rel="stylesheet" href="img/01-первый-экран-вариант-4.css?v=mobile-portrait-7">
-  <main class="hero" aria-labelledby="hero-title">
-    <div class="hero__art" aria-hidden="true"></div>
-
-    <header class="topbar">
-      <a class="brand" href="#top" aria-label="Евгения Сергеева, на главную">
-        <span class="brand__mark" aria-hidden="true">ЕС</span>
-        <span class="brand__text">
-          <span class="brand__name">Евгения Сергеева</span>
-          <span class="brand__line">Цифровая психология</span>
-        </span>
-      </a>
-      <p class="topbar__trust">Один вопрос — один разбор</p>
-    </header>
-
-    <div class="hero__layout" id="top">
-      <section class="hero__copy">
-        <p class="eyebrow"><span aria-hidden="true"></span><span class="eyebrow__label">Личность через числа<span class="eyebrow__mobile-break"><br></span>&nbsp; | &nbsp;Нумерология</span></p>
-        <h1 id="hero-title">
-          <span class="title--desktop">Не ищем ответ на всю<br>жизнь. Разбираем один<br><em>важный вопрос</em></span>
-          <span class="title--mobile">Не ищем ответ на всю жизнь. Разбираем один <em>важный вопрос</em></span>
-        </h1>
-        <p class="lead">Индивидуальный нумерологический разбор по дате рождения и вашему запросу: поймёте, в чём проблема ситуации, и получите конкретные шаги.</p>
-        <div class="hero__actions">
-          <a class="button button--primary кнопка--главная" href="https://t.me/SergeevaConsultBot" target="_blank" rel="noopener">Отправить заявку <span aria-hidden="true">↗</span></a>
-          <span class="hero__price">4&nbsp;900&nbsp;₽<small>за индивидуальный разбор</small></span>
-        </div>
-      </section>
-
-      <figure class="portrait первый-экран__картинка">
-        <div class="portrait__aura" aria-hidden="true"></div>
-        <img class="portrait__image" src="img/портрет-женщины-прозрачный.webp" alt="Евгения Сергеева" fetchpriority="high" loading="eager" decoding="async" width="640" height="650">
-        <div class="portrait__fade" aria-hidden="true"></div>
-      </figure>
-    </div>
-
-    <section class="facts" aria-label="Условия разбора">
-      <article class="fact"><span class="fact__number">01</span><p>Один вопрос — один индивидуальный разбор</p></article>
-      <article class="fact"><span class="fact__number">02</span><p>Ответ в голосовых сообщениях, без обязательного созвона</p></article>
-      <article class="fact"><span class="fact__number">03</span><p>Готовность — до двух суток после получения даты рождения и вопроса</p></article>
-      <article class="fact fact--price"><span class="fact__number">04</span><p>Стоимость — 4&nbsp;900&nbsp;₽</p></article>
-    </section>
-  </main>
-</section>
-<section class="блок блок--боль блок--тихо тёмный второй" id="экран-02" data-тип="боль" data-вёрстка="своя"><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div>
-  <div class="экран-02__переход" aria-hidden="true"></div>
-  <div class="экран-02__декор" aria-hidden="true">
-    <span class="экран-02__сфера экран-02__сфера--одна"></span>
-    <span class="экран-02__сфера экран-02__сфера--две"></span>
-  </div>
-  <div class="блок__внутри">
-    <div class="экран-02__сцена">
-      <div class="секция__шапка экран-02__шапка">
-        <p class="кикер">Один вопрос — один разбор</p>
-        <h2>Вопрос уже есть. Осталось понять, что с ним делать</h2>
-        <p class="лид секция__лид">Подойдёт вопрос о доходе, личном росте или самореализации — если вы хотите понять, в чём суть ситуации и что можно предпринять дальше.</p>
-      </div>
-
-      <ol class="экран-02__вопросы" aria-label="С какими вопросами можно прийти">
-        <li class="роль экран-02__вопрос экран-02__вопрос--первый">
-          <b>В какую сторону смотреть, чтобы повысить свой доход?</b>
-        </li>
-        <li class="роль экран-02__вопрос">
-          <b>Что мешает мне выйти на новый уровень?</b>
-        </li>
-        <li class="роль экран-02__вопрос">
-          <b>Каких качеств мне не хватает для кратного роста?</b>
-        </li>
-        <li class="роль экран-02__вопрос">
-          <b>Что мешает мне реализовать себя в важном для меня деле?</b>
-        </li>
-        <li class="роль экран-02__вопрос">
-          <b>Почему я знаю, чего хочу, но не решаюсь начать?</b>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
-<section class="блок блок--что-получите тёмный" id="экран-03" data-тип="что-получите" data-вёрстка="своя"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-фон)"></div>
-  <figure class="фото экран-03__волна" aria-hidden="true"><img src="img/voice-wave.webp" alt="" loading="lazy" decoding="async"></figure>
-  <div class="блок__внутри">
-    <div class="экран-03__итог">
-      <div class="экран-03__левая">
-        <div class="секция__шапка экран-03__шапка"><p class="кикер">По итогам разбора</p><h2>Ясность — это когда понятно, что делать дальше</h2><p class="лид секция__лид">Разбор помогает увидеть, в чём проблема ситуации, и получить инструкцию для дальнейших действий.</p></div>
-        <ul class="экран-03__список"><li class="экран-03__пункт">Понимание, в чём проблема именно вашей ситуации</li><li class="экран-03__пункт">Конкретные шаги: что необходимо делать дальше в рамках вашего вопроса</li><li class="экран-03__пункт">Информация и инструкция, к которым можно вернуться</li></ul>
-      </div>
-      <aside class="врезка экран-03__карточка"><p>Решение применять рекомендации или нет остаётся за вами</p></aside>
-    </div>
-    <div class="экран-03__маршрут">
-      <div class="экран-03__маршрут-шапка"><h3>Как это работает</h3><p class="экран-03__маршрут-ввод">Достаточно оставить заявку, дату рождения и вопрос, который сейчас важнее всего.</p></div>
-      <div class="маршрут" aria-label="Этапы консультации">
-        <article class="шаг"><span class="шаг__номер" aria-hidden="true">01</span><div><h4>Оставляете заявку</h4><p>Имя, способ связи, дату рождения и ваш вопрос.</p></div></article>
-        <article class="шаг"><span class="шаг__номер" aria-hidden="true">02</span><div><h4>Евгения готовит разбор</h4><p>Индивидуально — по дате рождения и вашему запросу.</p></div></article>
-        <article class="шаг"><span class="шаг__номер" aria-hidden="true">03</span><div><h4>Получаете разбор</h4><p>В голосовых сообщениях — без обязательного созвона.</p></div></article>
-        <article class="шаг"><span class="шаг__номер" aria-hidden="true">04</span><div><h4>Срок готовности</h4><p>После получения даты рождения и вопроса.</p><span class="шаг__срок">До двух суток</span></div></article>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="блок блок--о-себе светлый" id="экран-05" data-тип="о-себе" data-вёрстка="своя"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div>
-
-  <div class="экран-05__внутри">
-    <div class="экран-05__фон" aria-hidden="true">
-      <span class="экран-05__солнце"></span>
-    </div>
-    <div class="экран-05__сцена">
-      <figure class="аватар экран-05__портрет">
-  <img src="img/evgeniya-half-turn.webp" alt="Евгения Сергеева" loading="lazy" decoding="async">
-      </figure>
-      <div class="экран-05__содержание">
-        <p class="экран-05__кикер">Евгения Сергеева · консультант по цифровой психологии и нумерологии</p>
-        <h2 class="экран-05__заголовок">Мой путь к работе с числами начался задолго до нумерологии</h2>
-        <p class="экран-05__лид">С 2008 года я работаю с цифрами и аналитикой. Сегодня соединяю структурный подход с цифровой психологией, чтобы разбирать конкретный запрос человека.</p>
-
-        <dl class="экран-05__цифры" aria-label="Опыт и обучение">
-          <div>
-            <dt class="экран-05__число">2008</dt>
-            <dd class="экран-05__подпись-числа">работа с цифрами и аналитикой</dd>
-          </div>
-          <div>
-            <dt class="экран-05__число">360</dt>
-            <dd class="экран-05__подпись-числа">часов переподготовки</dd>
-          </div>
-        </dl>
-
-        <ul class="экран-05__факты">
-          <li>Высшее экономическое образование, специальность «бухгалтер-экономист»</li>
-          <li>Профессиональная переподготовка «Цифровая психология» — 360 часов</li>
-          <li>Квалификация «Психолог-консультант»</li>
-          <li>Обучение цифровой психологии по методу Кристины Егиазаровой</li>
-        </ul>
-
-        <p class="экран-05__вывод">Бухгалтерский и аналитический опыт не превращает нумерологию в математический расчёт. Но он сформировал привычку видеть структуру, проверять детали и не терять из виду суть вашего вопроса.</p>
-
-        <div class="экран-05__действия" aria-label="Связаться с Евгенией">
-          <a class="экран-05__кнопка экран-05__кнопка--telegram" data-contact-link="telegram" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
-          <a class="экран-05__кнопка экран-05__кнопка--vk" data-contact-link="vk" target="_blank" rel="noopener noreferrer">Записаться через ВК</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <script src="img/ссылки-связи.js"></script>
-  <script>
-    (function () {
-      var ссылки = window.СсылкиСвязи || {};
-      document.querySelectorAll("#экран-05 [data-contact-link]").forEach(function (кнопка) {
-        var адрес = ссылки[кнопка.getAttribute("data-contact-link")];
-        if (адрес) кнопка.href = адрес;
-      });
-    }());
-  </script>
-</section>
-<section class="блок блок--подвал тёмный" id="экран-06" data-тип="подвал"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-фон)"></div>
-  <div class="блок__внутри">
-    <div class="подвал__сетка">
-      <div>
-        <span class="подвал__лого">Личность через числа</span>
-        <p>Евгения Сергеева · владелец сайта</p>
-      </div>
-      <div>
-        <h4>Разделы</h4>
-        <div class="подвал__ссылки подвал__разделы">
-          <a href="#экран-1">О разборе</a>
-        </div>
-      </div>
-      <div>
-        <h4>Связь</h4>
-        <div class="подвал__ссылки">
-          <a href="https://t.me/SergeevaConsultBot" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
-        </div>
-      </div>
-    </div>
-    <div class="подвал__низ">
-      <span>© 2026 Евгения Сергеева</span>
-    </div>
-  </div>
-</section>
-</body>
 </html>
